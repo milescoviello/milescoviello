@@ -14,9 +14,12 @@ Website: [milescoviello.com](https://milescoviello.com)
 | [steelmc](https://github.com/milescoviello/steelmc) | Configure SteelSeries gear on Linux with no vendor software: keyboards, mice, headsets and more, from an app or the command line. |
 | [theia](https://github.com/milescoviello/theia) | A terminal browser for a homelab: every Proxmox node, VM and container, and the Docker containers inside them, in one live list. |
 | [homelabdashboard](https://github.com/milescoviello/homelabdashboard) | Live homelab monitoring dashboard: K3s + FastAPI + SSE, with real-time CPU/RAM/temp for K3s nodes and Proxmox hosts. |
-| [honeyshell](https://github.com/milescoviello/honeyshell) | A Debian 13 shell emulator faithful enough to put behind an SSH honeypot, with 237 differential test suites |
+| [honeyshell](https://github.com/milescoviello/honeyshell) | A Debian 13 shell emulator faithful enough to put behind an SSH honeypot, checked by differential suites against real bash and coreutils |
 | [music](https://github.com/milescoviello/music) | Native SwiftUI music client for Navidrome (iOS and linux) |
 | [nowplaying](https://github.com/milescoviello/nowplaying) | Live lyrics ticker for the KDE Plasma 6 panel, with homelab status when the music stops |
+| [tm](https://github.com/milescoviello/tm) | tmux manager: see what every session runs, snapshot it, bring it back after a reboot |
+| [qwen4-engine](https://github.com/milescoviello/qwen4-engine) | Single-slot persistent-kernel decode engine for Qwen4-35B-A3B on sm_120 |
+| [jellymc](https://github.com/milescoviello/jellymc) | Jellyfin client for iPhone/iPad (SwiftUI, AVPlayer) and Linux (GTK 4, libmpv) with one shared Swift core |
 
 ### Open source
 
