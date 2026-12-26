@@ -9,7 +9,7 @@ Website: [milescoviello.com](https://milescoviello.com), with more about the pro
 
 | Project | What it is |
 | --- | --- |
-| [OS-DEV](https://github.com/milescoviello/OS-DEV) | A hobby x86-64 OS: kernel, TLS 1.3, a JavaScript engine and a sandboxed web browser, with DOOM and Quake ported as apps. [Project page](https://milescoviello.com/projects/os-dev/) |
+| [OS-DEV](https://github.com/milescoviello/OS-DEV) | A hobby x86-64 OS in Rust: kernel, desktop, TLS 1.3, a JavaScript engine and a sandboxed web browser. Runs Firefox, DOOM and Quake. [Project page](https://milescoviello.com/projects/os-dev/) |
 | [mnemosyne](https://github.com/milescoviello/mnemosyne) | A terminal browser for your Claude Code history: search, tag and resume any past session, across every folder. |
 | [steelmc](https://github.com/milescoviello/steelmc) | Configure SteelSeries gear on Linux with no vendor software: keyboards, mice, headsets and more, from an app or the command line. [Project page](https://milescoviello.com/projects/steelmc/) |
 | [theia](https://github.com/milescoviello/theia) | A terminal browser for a homelab: every Proxmox node, VM and container, and the Docker containers inside them, in one live list. |
